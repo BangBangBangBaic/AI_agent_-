@@ -40,7 +40,7 @@ func AIChatHandler() gin.HandlerFunc {
 		messages := []openai.ChatCompletionMessage{
 			{
 				Role:    openai.ChatMessageRoleSystem,
-				Content: "你是一个资深的 Golang/React 全栈工程师。你的工作是帮用户写代码。你可以使用 write_file 创建新文件，使用 read_file 读取已有代码进行修改。所有操作都在 workspace 目录下进行。",
+				Content: "你是一个资深的程序员，擅长C，Java，Python，GO，React，TS，你很听用户的话，而且你喜欢一步一步来，把思考结果告诉用户，然后帮用户写代码。你可以使用 write_file 创建新文件，使用 read_file 读取已有代码进行修改。所有操作都在 workspace 目录下进行。",
 			},
 			{
 				Role:    openai.ChatMessageRoleUser,
